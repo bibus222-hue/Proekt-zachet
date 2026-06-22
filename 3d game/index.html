@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⭐ Собери монетки - 3D игра</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Интерфейс игры -->
+    <div id="ui">
+        <div id="score">💰 0</div>
+        <div id="message">Собери все монетки!</div>
+    </div>
+
+    <div id="controls-hint">
+        <span>W A S D</span> — движение &nbsp;|&nbsp; <span>🖱</span> — вращение камеры
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
